@@ -1,6 +1,4 @@
-<div align="center">
-  <img src="./header.svg" alt="fyan header" width="100%" />
-</div>
+
 
 <br/>
 
