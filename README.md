@@ -1,4 +1,6 @@
-
+<div align="center">
+  <img src="./myheader.svg" alt="fyan header" width="100%" />
+</div>
 
 <br/>
 
@@ -18,14 +20,12 @@
 
 ---
 
-### `01` About
-
+###About
 Mobile-focused at heart, with hands-on experience building across mobile and web platforms.
 
 <br/>
 
-### `02` Tech Stack
-
+###Tech Stack
 **Core**  
 ![Kotlin](https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=6398DF)
 ![Android](https://img.shields.io/badge/Android-161B22?style=flat-square&logo=android&logoColor=6398DF)
@@ -51,7 +51,7 @@ Mobile-focused at heart, with hands-on experience building across mobile and web
 ![Figma](https://img.shields.io/badge/Figma-161B22?style=flat-square&logo=figma&logoColor=7F9CF5)
 
 <br/>
-
+---
 <div align="center">
   <sub>© 2026 · BUILT WITH CURIOSITY.</sub>
 </div>
