@@ -1,7 +1,3 @@
-<div align="center">
-  <img src="./myheader.svg" alt="fyan header" width="100%" />
-</div>
-
 ### About
 Mobile-focused at heart, with hands-on experience building across mobile and web platforms.
 
