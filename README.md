@@ -2,22 +2,13 @@
   <img src="./myheader.svg" alt="fyan header" width="100%" />
 </div>
 
-<br/>
-
----
-
 ### About
-
 Mobile-focused at heart, with hands-on experience building across mobile and web platforms.
 
-<br/>
-
 ### Tech Stack
-
 **Core**  
 ![Kotlin](https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=6398DF)
 ![Android](https://img.shields.io/badge/Android-161B22?style=flat-square&logo=android&logoColor=6398DF)
-![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-161B22?style=flat-square&logo=jetpackcompose&logoColor=6398DF)
 ![Flutter](https://img.shields.io/badge/Flutter-161B22?style=flat-square&logo=flutter&logoColor=6398DF)
 ![Dart](https://img.shields.io/badge/Dart-161B22?style=flat-square&logo=dart&logoColor=6398DF)
 ![Firebase](https://img.shields.io/badge/Firebase-161B22?style=flat-square&logo=firebase&logoColor=6398DF)
