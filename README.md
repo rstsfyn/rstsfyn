@@ -4,28 +4,16 @@
 
 <br/>
 
-<div align="center">
-  <a href="https://github.com/rstsfyn">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub"/>
-  </a>
-  <a href="https://restusofyan.codingankuu.com">
-    <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=6398DF" alt="Portfolio"/>
-  </a>
-  <a href="https://linkedin.com/in/username-kamu">
-    <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=6398DF" alt="LinkedIn"/>
-  </a>
-</div>
-
-<br/>
-
 ---
 
-###About
+### About
+
 Mobile-focused at heart, with hands-on experience building across mobile and web platforms.
 
 <br/>
 
-###Tech Stack
+### Tech Stack
+
 **Core**  
 ![Kotlin](https://img.shields.io/badge/Kotlin-161B22?style=flat-square&logo=kotlin&logoColor=6398DF)
 ![Android](https://img.shields.io/badge/Android-161B22?style=flat-square&logo=android&logoColor=6398DF)
@@ -51,7 +39,7 @@ Mobile-focused at heart, with hands-on experience building across mobile and web
 ![Figma](https://img.shields.io/badge/Figma-161B22?style=flat-square&logo=figma&logoColor=7F9CF5)
 
 <br/>
----
+
 <div align="center">
   <sub>© 2026 · BUILT WITH CURIOSITY.</sub>
 </div>
