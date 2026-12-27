@@ -25,15 +25,6 @@ Mobile-focused at heart, with hands-on experience building across mobile and web
 ![Postman](https://img.shields.io/badge/Postman-161B22?style=flat-square&logo=postman&logoColor=7F9CF5)
 ![Figma](https://img.shields.io/badge/Figma-161B22?style=flat-square&logo=figma&logoColor=7F9CF5)
 
-<br/>
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=rstsfyn&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=161B22&title_color=6398DF&icon_color=7F9CF5&text_color=C9D1D9&ring_color=6398DF" />
-  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=rstsfyn&layout=compact&hide_border=true&bg_color=161B22&title_color=6398DF&text_color=C9D1D9" />
-</div>
-
-<br/>
-
 <div align="center">
   <sub>© 2026 · BUILT WITH CURIOSITY.</sub>
 </div>
