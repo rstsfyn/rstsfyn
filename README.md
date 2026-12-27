@@ -28,8 +28,8 @@ Mobile-focused at heart, with hands-on experience building across mobile and web
 <br/>
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=rstsfyn&show_icons=true&hide_border=true&bg_color=161B22&title_color=6398DF&icon_color=7F9CF5&text_color=C9D1D9&ring_color=6398DF" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rstsfyn&layout=compact&hide_border=true&bg_color=161B22&title_color=6398DF&text_color=C9D1D9" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api?username=rstsfyn&show_icons=true&hide_border=true&bg_color=161B22&title_color=6398DF&icon_color=7F9CF5&text_color=C9D1D9&ring_color=6398DF" />
+  <img height="165" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=rstsfyn&layout=compact&hide_border=true&bg_color=161B22&title_color=6398DF&text_color=C9D1D9" />
 </div>
 
 <br/>
